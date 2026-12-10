@@ -66,7 +66,7 @@ You can filter by month, project and agent, and there's a reset button that clea
 
 | File | What it is |
 |---|---|
-| `Salla_Power_BI_Dashboard.pbix` | The Power BI report |
+| `Salla Call Center Dashboard.pbix` | The Power BI report |
 | `images/` | Screenshots of the dashboard |
 
 To open it, download the `.pbix` file and open it in Power BI Desktop (free).
